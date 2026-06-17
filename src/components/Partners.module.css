@@ -1,0 +1,66 @@
+.partners {
+  padding: 2.5rem 0;
+  background-color: var(--color-white);
+  border-bottom: 1px solid rgba(229, 231, 235, 0.8);
+}
+
+.partnersContent {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.partnersTitle {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.logosGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .logosGrid {
+    gap: 3rem;
+  }
+}
+
+.logoItem {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #374151;
+  letter-spacing: -0.025em;
+}
+
+.bitcoin {
+  color: #f7931a;
+}
+
+.paypal {
+  color: #003087;
+}
+
+.visa {
+  color: #1a1f71;
+}
+
+.gpay {
+  color: #5f6368;
+}
+
+.apple {
+  color: #555555;
+}
+
+.amazon {
+  color: #232f3e;
+}

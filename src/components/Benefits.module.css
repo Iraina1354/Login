@@ -1,0 +1,85 @@
+.benefits {
+  padding: 4rem 1rem;
+  background-color: var(--color-white);
+}
+
+.benefitsContent {
+  max-width: 72rem;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .benefitsContent {
+    grid-template-columns: 3fr 2fr;
+  }
+}
+
+.textColumn {
+  display: flex;
+  flex-direction: column;
+}
+
+.benefitsTitle {
+  font-size: 1.875rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+  .benefitsTitle {
+    font-size: 2.25rem;
+  }
+}
+
+.highlight {
+  color: var(--color-orange);
+}
+
+.benefitsSubtext {
+  color: #6b7280;
+  font-size: 1.125rem;
+  margin-top: 0.75rem;
+  max-width: 32rem;
+}
+
+.cardColumn {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.talentCard {
+  background-color: var(--color-soft-gray);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(229, 231, 235, 0.6);
+  width: 100%;
+}
+
+.talentIcon {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.talentContent {
+  flex: 1;
+}
+
+.talentTitle {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--color-dark);
+}
+
+.talentDescription {
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}

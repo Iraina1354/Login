@@ -1,0 +1,35 @@
+:root {
+  --color-dark: #0b0c10;
+  --color-orange: #ff9f1c;
+  --color-orange-hover: #f7a028;
+  --color-gray-text: #4a5568;
+  --color-pastel-bg: linear-gradient(145deg, #f3e8ff, #e0f2fe);
+  --color-white: #ffffff;
+  --color-soft-gray: #f5f7fc;
+  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.04), 0 2px 8px rgba(0, 0, 0, 0.02);
+  --shadow-lg: 0 10px 25px -8px rgba(0, 0, 0, 0.06);
+  --font-family: 'Inter', 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-white);
+  color: var(--color-dark);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}

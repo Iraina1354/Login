@@ -1,0 +1,139 @@
+.hero {
+  background-image: url('https://images.unsplash.com/photo-1531538606174-0f90ff5dce83?w=1600&q=80');
+  background-size: cover;
+  background-position: center 30%;
+  background-blend-mode: overlay;
+  background-color: rgba(255, 248, 240, 0.72);
+  padding: 5rem 1rem;
+  position: relative;
+}
+
+.heroContent {
+  max-width: 64rem;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  z-index: 10;
+}
+
+.heroTitleWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@media (min-width: 768px) {
+  .heroTitleWrapper {
+    flex-direction: row;
+    justify-content: center;
+    gap: 0.75rem;
+  }
+}
+
+.heroTitle {
+  font-size: 2.25rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  color: var(--color-dark);
+}
+
+@media (min-width: 640px) {
+  .heroTitle {
+    font-size: 3rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .heroTitle {
+    font-size: 3.75rem;
+  }
+}
+
+.breakMobile {
+  display: inline;
+}
+
+@media (min-width: 640px) {
+  .breakMobile {
+    display: none;
+  }
+}
+
+.heroTitleWrapper svg {
+  width: 3rem;
+  height: 3rem;
+  fill: rgba(11, 12, 16, 0.7);
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .heroTitleWrapper svg {
+    width: 4rem;
+    height: 4rem;
+  }
+}
+
+.heroDescription {
+  font-size: 1.125rem;
+  max-width: 42rem;
+  margin: 1rem auto 0;
+  color: rgba(30, 30, 42, 0.8);
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+@media (min-width: 768px) {
+  .heroDescription {
+    font-size: 1.25rem;
+  }
+}
+
+.heroButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+@media (min-width: 640px) {
+  .heroButtons {
+    flex-direction: row;
+  }
+}
+
+.btnOrange {
+  background-color: var(--color-orange);
+  color: var(--color-dark);
+  font-weight: 600;
+  padding: 0.875rem 2rem;
+  border-radius: 9999px;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  display: inline-block;
+}
+
+.btnOrange:hover {
+  background-color: var(--color-orange-hover);
+}
+
+.btnOutline {
+  background-color: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(2px);
+  border: 1px solid rgba(209, 213, 219, 0.7);
+  color: var(--color-dark);
+  font-weight: 500;
+  padding: 0.875rem 2rem;
+  border-radius: 9999px;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  display: inline-block;
+}
+
+.btnOutline:hover {
+  background-color: rgba(255, 255, 255, 0.85);
+}

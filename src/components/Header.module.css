@@ -1,0 +1,136 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+
+/* Top Bar */
+.topBar {
+  background-color: var(--color-dark);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.75rem;
+  padding: 0.375rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topBarLeft {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.contactItem svg {
+  width: 0.75rem;
+  height: 0.75rem;
+  fill: currentColor;
+}
+
+.topBarRight {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.topBarRight a {
+  color: rgba(255, 255, 255, 0.8);
+  transition: opacity 0.2s;
+  display: inline-flex;
+}
+
+.topBarRight a:hover {
+  opacity: 0.7;
+}
+
+.topBarRight svg {
+  width: 0.875rem;
+  height: 0.875rem;
+  fill: currentColor;
+}
+
+/* Navbar */
+.navbar {
+  background-color: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(4px);
+  border-bottom: 1px solid rgba(229, 231, 235, 0.8);
+}
+
+.navContent {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+  height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--color-dark);
+}
+
+.navLinks {
+  display: none;
+  gap: 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.navLinks a {
+  color: #1e1e2a;
+  transition: color 0.15s;
+}
+
+.navLinks a:hover {
+  color: var(--color-orange);
+}
+
+.navLinkSpecial {
+  color: var(--color-orange) !important;
+  font-weight: 600;
+}
+
+.joinBtn {
+  background-color: var(--color-orange);
+  color: var(--color-dark);
+  font-weight: 600;
+  padding: 0.5rem 1.25rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  transition: background-color 0.2s;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.joinBtn:hover {
+  background-color: var(--color-orange-hover);
+}
+
+@media (min-width: 768px) {
+  .navLinks {
+    display: flex;
+  }
+}
+
+@media (max-width: 640px) {
+  .topBar {
+    flex-direction: column;
+    gap: 0.25rem;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .topBarLeft {
+    justify-content: center;
+  }
+}
